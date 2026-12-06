@@ -6,9 +6,8 @@
 
 ## 🚀 Introduction  
 This project is a **major data analytics case study** on Zomato restaurant data.  
-- 📂 **100K+ sales records** analyzed across multiple cities & cuisines  
+- 📂 **150K+ orders** (150,281), **148K+ restaurants** (148,544) and **100K users** analyzed across multiple cities & cuisines  
 - 🍽️ **5 relational tables** covering restaurants, menus, orders, users & food items  
-- 📈 Achieved **97%+ accuracy** in KPI validation after cleaning & transformations  
 - 📊 Final outputs presented as **SQL queries, Python visualizations, and Tableau dashboards**  
 
 The project demonstrates **how raw restaurant data is transformed into actionable intelligence** for decision-making in the food-tech industry.  
@@ -30,20 +29,15 @@ The project demonstrates **how raw restaurant data is transformed into actionabl
 ✔ Cleaned inconsistent datatypes (INT → VARCHAR → FLOAT fixes)  
 ✔ Removed duplicates, orphan records, and missing values  
 
-✅ Post-cleaning validation confirmed **97% consistency with original reports**.  
 
 ---
 ## 📂 Folder Structure
 ```bash
 Zomato_Data_Vision/
 │
-├── Dataset/                                    # Contains raw CSV and ZIP files
-├── Images/                                     # ERD, visualization, title images
-├── SQL/                                        # SQL scripts for this project
-├── Solutions/                                  # Details solutions, outputs with visualizations
-├── Requirements.txt                            # Project requirements
-├── README.md                                   # Overvier of the project
-└── Licence                                     # Licence details
+├── Dataset/        # CSV and ZIP data files + dataset_analysis.ipynb (Python)
+├── Images/         # ERD and visualization images
+└── README.md
 ```
 
 ## 🗄️ Database Schema & ERD  
