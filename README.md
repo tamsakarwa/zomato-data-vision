@@ -37,6 +37,9 @@ Zomato_Data_Vision/
 │
 ├── Dataset/        # CSV and ZIP data files + dataset_analysis.ipynb (Python)
 ├── Images/         # ERD and visualization images
+├── SQL/            # table_formation, data_cleaning, foreign_key and analysis queries
+├── Solutions/      # solutions_and_visualizations.md (query results and charts)
+├── requirements.txt
 └── README.md
 ```
 
